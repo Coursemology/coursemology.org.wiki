@@ -51,6 +51,12 @@ The database should now be running in the background. Lastly, configure the data
 
 Head over to the Facebook developers [page](https://developers.facebook.com/apps) and create a Facebook App. Any name will do.
 
+![Facebook Apps](http://i.imgur.com/xFlP6ak.png)
+
+Once created, a page like this will be presented to you, you will need the App ID and the App Secret for the rails configuration later.
+
+![App ID](http://i.imgur.com/N29cBWS.png)
+
 ## Setting Up the Coursemology Rails App
 
 You made it! It probably took like an hour so far. It's definitely not as quick as what the `README.md` file promised. Alright, now onto the rails application.
