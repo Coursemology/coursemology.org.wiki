@@ -24,7 +24,7 @@ To install ruby, we shall use [RVM](http://rvm.io/). RVM stands for Ruby Version
 
     curl -L get.rvm.io | bash -s stable
 
-Once done, add this to your `.zprofile` or `.zshrc`. Why zsh and not bash you say? Well, course we're hipsters. Hipsters use zsh.
+Once done, add this to your `.zprofile` or `.zshrc`. Why `zsh` and not `bash` you say? Well, course we're hipsters. Hipsters use `zsh`.
 
     [[ -s "$HOME/.rvm/scripts/rvm" ]] && source "$HOME/.rvm/scripts/rvm"
 
@@ -34,7 +34,7 @@ Next, reopen your terminal and install ruby 1.9.3. Meanwhile, you may grab a cup
 
 ## MySQL Installation
 
-On Arch, MySQL is replaced by [MariaDB](https://mariadb.org/). Using it for Coursemology developement wouldn't be much of an issue as it is drop in replacement for MySQL.
+On Arch, MySQL is replaced by [MariaDB](https://mariadb.org/). Using it for Coursemology developement wouldn't be much of an issue as it is a drop in replacement for MySQL.
 
     sudo pacman -S mariadb
 
@@ -42,7 +42,7 @@ Start the `mysqld` service. (To start the `mysqld` service on bootup, simply run
 
     sudo systemctl start mysqld
 
-The database should be running in the background. Lastly, configure the database with the provided script and restart the service. In the interactive script, you will required to set a password for the root user. This password is required for the database connector in `rails` later on.
+The database should now be running in the background. Lastly, configure the database with the provided script and restart the service. In the interactive script, you will get to set a password for the root user. Use the same password for the database connector in rails later on.
 
     mysql_secure_installation
     sudo systemctl restart mysqld
@@ -53,7 +53,7 @@ Head over to the Facebook developers [page](https://developers.facebook.com/apps
 
 ## Setting Up the Coursemology Rails App
 
-You made it! It probably took like an hour so far. It's definitely not as quick as what the `README.MD` promised. Alright, now onto the rails application.
+You made it! It probably took like an hour so far. It's definitely not as quick as what the `README.md` file promised. Alright, now onto the rails application.
 
 ### Rails Configuration Files
 
@@ -77,7 +77,7 @@ Replace `mailer_sender` with the "from" email address that you want to use and m
 
     config.omniauth :facebook, "229696980559030", '1ab65aab7f3c5e86c8fdd9c254d9b206'
 
-The last configuration file you need to change is the `database.yml` file. Copy the sample configuration file and change the username and password for the development server to whatever you set for MySQL previously.
+The last configuration file you need to change is the `database.yml` file. Copy the sample configuration file and change the username and password for the development server to whatever you've set for MySQL previously.
 
     cp config/database.yml.sample config/database.yml
     vim config/database.yml
@@ -92,7 +92,7 @@ According to `README.md`, you will need to export these environment variables. N
 The gems required for Coursemology are installed using `bundler`.
 
     gem install bundler 
-    bundle install
+    bundle install # may take a while
 
 ### Database Magic
 
