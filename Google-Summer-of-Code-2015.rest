@@ -21,14 +21,10 @@ Ideas
 
 Text training question
 ----------------------
-================  ==========
-Description       There are currently only MCQ/MRQ and coding auto-graded questions. We would like another auto-graded questions where students enter a string and the auto-grader will match the string against the correct answer provided.
-
-Expected Outcome   OUTPUT
-Required Skills    RUBY
-Difficulty         LOW
-Moderate           WANGQIANG
-=================  ==========
-
-
-2ND IDEA
+=====================  ==========
+Brief explanation      There are currently only MCQ/MRQ and coding auto-graded questions. We would like another auto-graded questions where students enter a string and the auto-grader will match the string against the correct answer provided.
+Expected results       OUTPUT
+Required skills        RUBY
+Difficulty level       MID
+Mentor(s)              Brian
+=====================  ==========
