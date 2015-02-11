@@ -1,25 +1,36 @@
-Ideas for Google Summer of Code 2015
-====================================
-
 .. contents::
 
-Guidelines
-==========
+Getting Started
+===============
 
-Coursemology and Google Summer of Code
+
+"I'm new. What is Coursemology?"
 --------------------------------
 
 What is coursemlogy here
+(Why join our project?) Coursemology is awesome
 
-Information for Students
-------------------------
+
+"If I join this project, what will I get to learn?"
+--------------------------------------------
+
+- Ruby on Rails.
+
+
+"I'm interested and would like to find out more. How can I get started?"
+----------------------------------------
 
 If you're interested in participating in GSoC 2015 as a student, you should join the `coursemologydev`_ mailing list and post your questions and ideas there. 
 
-Ideas
-=====
+Gitter account.
 
-Text training question
+Give them a trail as a student. To try. Create a course for them.
+
+
+Possible Project Ideas
+======================
+
+New Question Type: Text Response Questions
 ----------------------
 =====================  ==========
 Brief explanation      There are currently only MCQ/MRQ and coding auto-graded questions. We would like another auto-graded questions where students enter a string and the auto-grader will match the string against the correct answer provided.
