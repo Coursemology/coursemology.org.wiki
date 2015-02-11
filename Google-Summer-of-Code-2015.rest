@@ -29,8 +29,8 @@ Give them a trail as a student. To try. Create a course for them.
 Possible Project Ideas
 ======================
 
-New Question Type: Text Response Questions
-------------------------------------------
+New Question Type Text Response Questions
+-----------------------------------------
 
 =====================  ==========
 Brief explanation      There are currently only MCQ/MRQ and coding auto-graded questions. We would like another auto-graded questions where students enter a string and the auto-grader will match the string against the correct answer provided.
