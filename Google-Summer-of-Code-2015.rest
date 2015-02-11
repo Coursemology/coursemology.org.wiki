@@ -3,17 +3,24 @@
 Getting Started
 ===============
 
+"What is Coursemology?"
+^^^^^^^^^^^^^^^^^^^^^^^
 
-**"What is Coursemology?"**
+Coursemology is a learning platform with gamification built into its core. Students will enjoy earning Experience Points, leveling up and scaling the leaderboard. For the educator, Coursemology comes with powerful monitoring and analytics features that allow him/her to easily keep track of each students' learning in real time.
 
-What is coursemlogy here
+Whether you are a high school teacher or a college professor with a cadre of teaching assistants (or a teaching assistant), Coursemology is free and can be customized to suit your needs. 
+
 (Why join our project?) Coursemology is awesome
+
+Try out the platform here: http://coursemology.org/courses/186/
+
 
 
 **"What will I get to learn?"**
 
 
 - Ruby on Rails.
+- Get to work 
 
 
 **"I'm interested and would like to find out more. How can I get started?"**
