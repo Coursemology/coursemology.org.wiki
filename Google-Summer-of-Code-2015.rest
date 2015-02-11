@@ -4,21 +4,20 @@ Getting Started
 ===============
 
 
-"I'm new. What is Coursemology?"
---------------------------------
+**"What is Coursemology?"**
 
 What is coursemlogy here
 (Why join our project?) Coursemology is awesome
 
 
-"If I join this project, what will I get to learn?"
---------------------------------------------
+**"What will I get to learn?"**
+
 
 - Ruby on Rails.
 
 
-"I'm interested and would like to find out more. How can I get started?"
-----------------------------------------
+**"I'm interested and would like to find out more. How can I get started?"**
+
 
 If you're interested in participating in GSoC 2015 as a student, you should join the `coursemologydev`_ mailing list and post your questions and ideas there. 
 
