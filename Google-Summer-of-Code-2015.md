@@ -1,6 +1,23 @@
-# Introduction
-.
+Ideas for Google Summer of Code 2014
+====================================
 
+.. contents::
+
+Guidelines
+==========
+
+Coursemology and Google Summer of Code
+--------------------------------
+
+What is coursemlogy here
+
+Information for Students
+------------------------
+
+If you're interested in participating in GSoC 2015 as a student, you should join the `coursemologydev`_ mailing list and post your questions and ideas there. 
+
+Ideas
+=====
 # Project Ideas
 
 ### Text training question
