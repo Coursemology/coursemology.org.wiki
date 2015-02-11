@@ -4,6 +4,7 @@ Getting Started
 ===============
 
 **"What is Coursemology?"**
+---------------------------
 
 Coursemology is a learning platform with gamification built into its core. Students will enjoy earning Experience Points, leveling up and scaling the leaderboard. For educators, Coursemology comes with powerful monitoring and analytics features that allow near real-time tracking of each students' learning.
 
@@ -14,6 +15,7 @@ Try out the platform here: http://coursemology.org/courses/186/
 
 
 **"What will I get to learn?"**
+-------------------------------
 
 
 - Ruby on Rails.
@@ -21,6 +23,7 @@ Try out the platform here: http://coursemology.org/courses/186/
 
 
 **"I'm interested and would like to find out more. How can I get started?"**
+----------------------------------------------------------------------------
 
 Have a chat with us!
 
@@ -44,3 +47,6 @@ Required skills        RUBY
 Difficulty level       MID
 Mentor(s)              Brian
 =====================  ==========
+
+Javascript
+------------------
