@@ -37,16 +37,27 @@ Give them a trail as a student. To try. Create a course for them.
 Possible Project Ideas
 ======================
 
+Project: Multiple Programming Language Framework
+------------------------------------------------
+
+=====================  ==========
+Brief explanation      Whether we’ll add a new programming language to our system depends on the requirements of courses. Currently the programming languages are hardcoded, however, it works well because we don’t have many languages. To think further, new teachers would require more programming languages and we need a framework to make inserting new languages more easy.
+Expected results       - Provide an interface to add/delete programming languages
+                       - Not require code modification on other parts when adding/deleting a language
+                       - Code evaluator
+Required skills        Ruby on Rails
+Difficulty level       High
+Mentor(s)              Joel Low, Wang Qiang
+=====================  ==========
+
 New Question Type Text Response Questions
 -----------------------------------------
 
 =====================  ==========
 Brief explanation      There are currently only MCQ/MRQ and coding auto-graded questions. We would like another auto-graded questions where students enter a string and the auto-grader will match the string against the correct answer provided.
 Expected results       OUTPUT
-Required skills        RUBY
-Difficulty level       MID
-Mentor(s)              Brian
+Required skills        Ruby on Rails
+Difficulty level       Low
+Mentor(s)              Brian Koh, Weiqing Toh
 =====================  ==========
 
-Javascript
-------------------
