@@ -34,8 +34,8 @@ Gitter account.
 Give them a trail as a student. To try. Create a course for them.
 
 
-Possible Project Ideas
-======================
+Project Ideas
+=============
 
 Project: Multiple Programming Language Framework
 ------------------------------------------------
@@ -50,7 +50,20 @@ Difficulty level       High
 Mentor(s)              Joel Low, Wang Qiang
 =====================  ==========
 
-New Question Type Text Response Questions
+Project: Global Code Rendering 
+------------------------------
+
+=====================  ==========
+Brief explanation      Coding and evaluating code online is a feature of Coursemology. 
+Expected results       - Provide an interface to add/delete programming languages
+                       - Not require code modification on other parts when adding/deleting a language
+                       - Including code evaluator for code evaluation of different languages
+Required skills        Ruby on Rails, JavaScript
+Difficulty level       High
+Mentor(s)              Wang Qiang, Jason Yeo
+=====================  ==========
+
+Project: New Question Type Text Response Questions
 -----------------------------------------
 
 =====================  ==========
@@ -60,4 +73,3 @@ Required skills        Ruby on Rails
 Difficulty level       Low
 Mentor(s)              Brian Koh, Weiqing Toh
 =====================  ==========
-
