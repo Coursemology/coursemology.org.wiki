@@ -44,7 +44,7 @@ Project: Multiple Programming Language Framework
 Brief explanation      Whether we’ll add a new programming language to our system depends on the requirements of courses. Currently the programming languages are hardcoded, however, it works well because we don’t have many languages. To think further, new teachers would require more programming languages and we need a framework to make inserting new languages more easy.
 Expected results       - Provide an interface to add/delete programming languages
                        - Not require code modification on other parts when adding/deleting a language
-                       - Code evaluator
+                       - Including code evaluator for code evaluation of different languages
 Required skills        Ruby on Rails
 Difficulty level       High
 Mentor(s)              Joel Low, Wang Qiang
