@@ -76,12 +76,25 @@ Difficulty level       Medium
 Mentor(s)              Weiqing Toh, Jason Yeo
 =====================  ==========
 
+Project: Code modification and evaluation in grading pages
+------------------------------
+
+=====================  ==========
+Brief explanation      In Coursemology students can submit code which will be auto-graded by our system, and teachers are supposed to give grade according to the auto-graded results. However, sometimes students' code cannot be tested due to mistakes/typos and teachers might to slightly modify students' code and get the evaluation results again.
+Expected results       - Teachers should modify code in a separate view/tab
+                       - Provide proper buttons to let teachers re-run/revert the code
+                       - Students' original code should not be modified
+Required skills        Ruby on Rails, JavaScript
+Difficulty level       Medium
+Mentor(s)              Jason Yeo, Brian Koh
+=====================  ==========
+
 Project: New Question Type Text Response Questions
 -----------------------------------------
 
 =====================  ==========
 Brief explanation      There are currently only MCQ/MRQ and coding auto-graded questions. We would like another auto-graded questions where students enter a string and the auto-grader will match the string against the correct answer provided.
-Expected results       OUTPUT
+Expected results       - Hints should be showed when students' answers do not match any given answers.
 Required skills        Ruby on Rails
 Difficulty level       Low
 Mentor(s)              Brian Koh, Weiqing Toh
