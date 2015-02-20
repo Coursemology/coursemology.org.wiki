@@ -71,7 +71,7 @@ Brief explanation      To make Coursemology looks more like an application and i
 Expected results       - There is no save/submit button in settings/management pages and any changes made by user should be immediately saved on server
                        - If the changes are not valid, they should not be saved and hints should be displayed
                        - If user’s browser doesn’t support JavaScript, the original view with save/submit button should be showed
-Required skills        Ruby on Rails, JavaScript
+Required skills        Ruby on Rails, JavaScript(Ajax)
 Difficulty level       Medium
 Mentor(s)              Weiqing Toh, Jason Yeo
 =====================  ==========
